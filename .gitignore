@@ -1,0 +1,26 @@
+# Build artifacts
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+*.o
+*.a
+*.so
+*.so.*
+compile_commands.json
+
+# Runtime files
+.env
+*.log
+sis_logger_test.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp

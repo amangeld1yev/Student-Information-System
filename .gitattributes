@@ -1,0 +1,10 @@
+* text=auto
+
+# Shell scripts and Dockerfile must keep LF line endings; CRLF breaks
+# shebangs when the repository is cloned on Windows and run in WSL.
+*.sh text eol=lf
+sis text eol=lf
+Dockerfile text eol=lf
+*.sql text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf

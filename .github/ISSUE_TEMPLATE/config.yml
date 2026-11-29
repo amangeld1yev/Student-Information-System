@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Project documentation
+    url: https://github.com/YOUR_GITHUB_USERNAME/sis-project#readme
+    about: Check README, INSTALL and MANUAL before opening an issue.

@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+#
+# sis - run the SIS CLI inside the running application container.
+# This is a thin wrapper around: docker exec -i sis-app sis <args>
+
+set -euo pipefail
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+
+# shellcheck source=scripts/lib/common.sh
+# shellcheck disable=SC1091
+source "$SCRIPT_DIR/scripts/lib/common.sh"
+
+load_env "$SCRIPT_DIR/.env"
+require_docker
+
+: "${APP_CONTAINER:=sis-app}"
+
+if ! container_running "$APP_CONTAINER"; then
+    die "Application container '$APP_CONTAINER' is not running. Run ./scripts/start.sh first."
+fi
+
+exec docker exec -i "$APP_CONTAINER" sis "$@"
