@@ -146,7 +146,7 @@ void validateEmail(const std::string& value) {
     const std::string cleaned = trim(value);
     if (cleaned.empty()) {
         throw ValidationError("Email is required.");
-    }
+ }
     if (cleaned.size() > kMaxEmailLength) {
         throw ValidationError("Invalid email: value must have at most " +
                               std::to_string(kMaxEmailLength) + " characters.");
@@ -154,7 +154,7 @@ void validateEmail(const std::string& value) {
 
     // Deliberately simple: one '@', a dot in the domain and a 2+ letter TLD.
     static const std::regex pattern(
-        R"(^[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$)",
+        R"(^[A-Za-z0-9_%+\-]+(\.[A-Za-z0-9_%+\-]+)*@([A-Za-z0-9]([A-Za-z0-9\-]*[A-Za-z0-9])?\.)+[A-Za-z]{2,}$)",
         std::regex::ECMAScript);
     if (!std::regex_match(cleaned, pattern) ||
         cleaned.find("..") != std::string::npos) {
