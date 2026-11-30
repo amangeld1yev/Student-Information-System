@@ -68,6 +68,14 @@ SIS_TEST(validation_rejects_bad_email_addresses) {
                      ValidationError);
     SIS_CHECK_THROWS(validation::validateEmail("ali..yilmaz@school.edu"),
                      ValidationError);
+       SIS_CHECK_THROWS(validation::validateEmail(".ali@school.edu"),
+                     ValidationError);
+    SIS_CHECK_THROWS(validation::validateEmail("ali.@school.edu"),
+                     ValidationError);
+    SIS_CHECK_THROWS(validation::validateEmail("ali@-school.edu"),
+                     ValidationError);
+    SIS_CHECK_THROWS(validation::validateEmail("ali@school-.edu"),
+                     ValidationError);
 }
 
 SIS_TEST(validation_normalizes_student_fields) {
