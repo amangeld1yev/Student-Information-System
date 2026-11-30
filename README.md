@@ -9,10 +9,10 @@ tests, a GitHub Actions pipeline and a public Docker Hub image.
 > <https://hub.docker.com/r/YOUR_DOCKERHUB_USERNAME/sis-project-app>
 >
 > **CI status:**
-> ![CI](https://github.com/YOUR_GITHUB_USERNAME/sis-project/actions/workflows/ci.yml/badge.svg)
+> ![CI](https://github.com/amangeld1yev/Student-Information-System/actions/workflows/ci.yml/badge.svg)
 >
-> Replace `YOUR_GITHUB_USERNAME` and `YOUR_DOCKERHUB_USERNAME` before
-> submission. See [docs/PERSONALIZE.md](docs/PERSONALIZE.md).
+> Docker Hub image details will be updated after the image is published.
+>See [docs/PERSONALIZE.md](docs/PERSONALIZE.md) for configuration details.
 
 ---
 
@@ -133,8 +133,8 @@ Full instructions, including WSL setup and troubleshooting, are in
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/sis-project.git
-cd sis-project
+git clone https://github.com/amangeld1yev/Student-Information-System.git
+cd Student-Information-System
 ```
 
 ### 2. Configure the environment

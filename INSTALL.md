@@ -93,15 +93,15 @@ pkg-config --modversion libpqxx
 ### Option A — clone from GitHub
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/sis-project.git
-cd sis-project
+git clone https://github.com/amangeld1yev/Student-Information-System.git
+cd Student-Information-System
 ```
 
 ### Option B — unpack the submission archive
 
 ```bash
 unzip "STUDENTNUMBER - NAME - SURNAME.zip"
-cd sis-project
+cd Student-Information-System
 ```
 
 Make the scripts executable (required after cloning on Windows):
