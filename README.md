@@ -6,7 +6,7 @@ validation, transaction management, structured logging, unit and integration
 tests, a GitHub Actions pipeline and a public Docker Hub image.
 
 > **Docker Hub image:**
-> <https://hub.docker.com/r/YOUR_DOCKERHUB_USERNAME/sis-project-app>
+> <https://hub.docker.com/r/amangeld1yev/sis-project-app>
 >
 > **CI status:**
 > ![CI](https://github.com/amangeld1yev/Student-Information-System/actions/workflows/ci.yml/badge.svg)
@@ -291,8 +291,8 @@ database.
 ## Docker Hub
 
 ```bash
-docker pull YOUR_DOCKERHUB_USERNAME/sis-project-app:v1.0
-docker run --rm YOUR_DOCKERHUB_USERNAME/sis-project-app:v1.0 version
+docker pull amangeld1yev/sis-project-app:v1.0
+docker run --rm amangeld1yev/sis-project-app:v1.0 version
 ```
 
 The image is publicly accessible and is also linked at the top of this file.
