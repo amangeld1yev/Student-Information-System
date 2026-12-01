@@ -6,8 +6,7 @@
 FROM ubuntu:24.04 AS builder
 
 ARG DEBIAN_FRONTEND=noninteractive
-
-RUN apt-get update \
+RUN apt-get -o Acquire::Retries=5 -o Acquire::http::Timeout=30 update \
     && apt-get install -y --no-install-recommends \
         build-essential \
         cmake \
@@ -39,7 +38,7 @@ LABEL org.opencontainers.image.title="SIS - Student Information System CLI" \
       org.opencontainers.image.version="1.0.0" \
       org.opencontainers.image.licenses="MIT"
 
-RUN apt-get update \
+RUN apt-get -o Acquire::Retries=5 -o Acquire::http::Timeout=30 update \
     && apt-get install -y --no-install-recommends \
         libpq5 \
         libpqxx-7.8t64 \
