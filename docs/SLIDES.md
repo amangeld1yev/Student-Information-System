@@ -22,8 +22,8 @@ The source is plain Markdown, so it also opens in any editor.
 
 System Programming term project — December 2025
 
-GitHub: `github.com/YOUR_GITHUB_USERNAME/sis-project`
-Docker Hub: `hub.docker.com/r/YOUR_DOCKERHUB_USERNAME/sis-project-app`
+GitHub: `github.com/amangeld1yev/Student-Information-System`
+Docker Hub: `hub.docker.com/r/amangeld1yev/sis-project-app`
 
 ---
 
