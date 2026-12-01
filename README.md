@@ -11,7 +11,6 @@ tests, a GitHub Actions pipeline and a public Docker Hub image.
 > **CI status:**
 > ![CI](https://github.com/amangeld1yev/Student-Information-System/actions/workflows/ci.yml/badge.svg)
 >
-> Docker Hub image details will be updated after the image is published.
 >See [docs/PERSONALIZE.md](docs/PERSONALIZE.md) for configuration details.
 
 ---
@@ -240,6 +239,8 @@ Full reference: [MANUAL.md](MANUAL.md).
 ├── docs/
 │   ├── ARCHITECTURE.md
 │   ├── DEMO.md
+│   ├── GIT_COMMANDS.md
+│   ├── SLIDES.md
 │   ├── GITHUB_PLAN.md
 │   ├── PERSONALIZE.md
 │   └── PRESENTATION.md
@@ -291,8 +292,8 @@ database.
 ## Docker Hub
 
 ```bash
-docker pull amangeld1yev/sis-project-app:v1.0
-docker run --rm amangeld1yev/sis-project-app:v1.0 version
+docker pull amangeld1yev/sis-project-app:v0.1.0
+docker run --rm amangeld1yev/sis-project-app:v0.1.0 version
 ```
 
 The image is publicly accessible and is also linked at the top of this file.
