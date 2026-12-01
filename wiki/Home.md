@@ -20,8 +20,8 @@ running in Docker containers with PostgreSQL, orchestrated by Bash scripts
 
 ## Repository
 
-- GitHub: `https://github.com/YOUR_GITHUB_USERNAME/sis-project`
-- Docker Hub: `https://hub.docker.com/r/YOUR_DOCKERHUB_USERNAME/sis-project-app`
+- GitHub: `https://github.com/amangeld1yev/Student-Information-System`
+- Docker Hub: `https://hub.docker.com/r/amangeld1yev/sis-project-app`
 
 ## Deliverables
 
@@ -40,7 +40,7 @@ running in Docker containers with PostgreSQL, orchestrated by Bash scripts
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/sis-project.git
+git clone https://github.com/amangeld1yev/Student-Information-System.git
 cd sis-project
 cp .env.example .env
 chmod +x sis scripts/*.sh scripts/lib/*.sh
