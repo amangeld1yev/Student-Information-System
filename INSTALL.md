@@ -32,13 +32,13 @@ sudo systemctl enable --now docker
 # Run docker without sudo (log out and back in afterwards)
 sudo usermod -aG docker "$USER"
 ```
-
 Verify:
 
 ```bash
 docker --version
 docker run --rm hello-world
 ```
+Confirm that Docker Engine is version 24 or newer.
 
 ### 2.2 Windows 11 + WSL2
 
@@ -299,7 +299,7 @@ rm -rf build
 | `permission denied ... docker.sock` | User not in `docker` group | `sudo usermod -aG docker "$USER"`, then log out/in |
 | `PostgreSQL did not become ready within 60s` | Wrong password, port conflict or slow first start | `docker logs sis-postgres`; wait longer; `./scripts/reset.sh` |
 | `Application container 'sis-app' is not running` | Containers were stopped | `./scripts/start.sh` |
-| `password authentication failed` | `.env` changed after the volume was created | `./scripts/reset.sh && ./scripts/start.sh` |
+| `password authentication failed` | `.env` changed after the volume was created | If the existing data is disposable, run `./scripts/reset.sh && ./scripts/start.sh`. Warning: this deletes all database|
 | `network sis-net has active endpoints` | Containers still attached | `./scripts/stop.sh` then retry |
 | `$'\r': command not found` | CRLF line endings | `sed -i 's/\r$//' sis scripts/*.sh scripts/lib/*.sh` |
 | `pkg-config: libpqxx not found` | Dev package missing | `sudo apt-get install -y libpqxx-dev pkg-config` |

@@ -325,7 +325,6 @@ View container logs:
 docker logs sis-app
 docker logs --tail 50 -f sis-app
 ```
-
 Enable debug output:
 
 ```bash
@@ -336,15 +335,6 @@ SIS_LOG_LEVEL=debug
 ```bash
 ./scripts/start.sh
 ```
-
-Persist logs to a file inside the container (optional):
-
-```bash
-docker run ... --env SIS_LOG_FILE=/var/log/sis/sis.log ...
-```
-
-The image creates `/var/log/sis` and runs as the non-root user `sis`.
-
 ---
 
 ## 13. Backup and restore
@@ -365,15 +355,24 @@ docker exec -i sis-postgres pg_restore -U sis -d sis --clean --if-exists < sis-b
 
 Plain SQL alternative:
 
+Create a SQL backup:
+
 ```bash
 docker exec sis-postgres pg_dump -U sis -d sis > sis-backup.sql
-./scripts/reset.sh && ./scripts/start.sh
+```
+
+Restore from SQL backup:
+
+**Warning:** The following commands delete the existing database data. Make sure you have a valid backup before proceeding.
+
+```bash
+./scripts/reset.sh
+./scripts/start.sh
+docker exec sis-postgres psql -U sis -d sis -c "DROP SCHEMA public CASCADE; CREATE SCHEMA public;"
 docker exec -i sis-postgres psql -U sis -d sis < sis-backup.sql
 ```
 
 Adjust the database name and user if you changed `.env`.
-
----
 
 ## 14. Operational tips
 
